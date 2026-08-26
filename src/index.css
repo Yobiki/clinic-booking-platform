@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #0f172a;
+  background: #f8fafc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; background: #f8fafc; }
+* { box-sizing: border-box; }
+button, a, input, select, textarea { outline-color: #14b8a6; }
+::selection { background: #ccfbf1; color: #134e4a; }
+
+.container-shell { width: min(1180px, calc(100% - 2rem)); margin-inline: auto; }
+.section-pad { padding-block: clamp(4rem, 8vw, 7rem); }
+.glass { background: rgba(255,255,255,.78); backdrop-filter: blur(18px); border: 1px solid rgba(255,255,255,.75); }
+.soft-shadow { box-shadow: 0 24px 80px rgba(15, 23, 42, .08); }
+.card-shadow { box-shadow: 0 16px 44px rgba(15, 23, 42, .07); }
+.text-balance { text-wrap: balance; }
+
+.hero-grid {
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(45,212,191,.12), transparent 28%),
+    radial-gradient(circle at 82% 22%, rgba(56,189,248,.12), transparent 28%),
+    linear-gradient(180deg,#ffffff 0%,#f4fbfb 100%);
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(#94a3b8 0.65px, transparent 0.65px);
+  background-size: 18px 18px;
+}
