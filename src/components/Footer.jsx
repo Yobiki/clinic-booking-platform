@@ -7,6 +7,19 @@ export default function Footer(){
       <div><h4 className="mb-4 font-bold text-white">Clinic</h4><div className="grid gap-3 text-sm"><Link to="/about">About Us</Link><Link to="/doctors">Doctors</Link><Link to="/reviews">Reviews</Link></div></div>
       <div><h4 className="mb-4 font-bold text-white">Patient</h4><div className="grid gap-3 text-sm"><Link to="/book">Book Appointment</Link><Link to="/appointments">Appointment Status</Link><Link to="/contact">Contact</Link></div></div>
       <div><h4 className="mb-4 font-bold text-white">Contact</h4><div className="grid gap-3 text-sm"><span className="flex gap-2"><Phone size={16}/>+91 9134646427</span><span className="flex gap-2"><Mail size={16}/>care@carepoint.in</span><span className="flex gap-2"><MapPin size={16}/>Kolkata, West Bengal</span></div></div>
-    </div><div className="border-t border-slate-800 py-5 text-center text-xs text-slate-500">© 2026 https://www.oplstechnologies.com/</div>
+    </div><div className="border-t border-slate-800 py-5 text-center text-xs text-slate-500">© 2026 Oplstechnologies</div>
+      <div className="border-t border-slate-800 py-5 text-center text-xs text-slate-500">
+  © 2026{' '}
+  <a 
+    href="https://www.oplstechnologies.com/" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    className="hover:underline hover:text-slate-300 transition-colors"
+  >
+    Oplstechnologies
+  </a>
+</div>
+
+  
   </footer>
 }
